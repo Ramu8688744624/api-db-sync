@@ -1,0 +1,7 @@
+Metric,Value
+Total Users from API,10
+Valid Users,10
+Invalid Users,0
+Inserted into DB,10
+Duplicates Skipped,0
+DB Errors,0
